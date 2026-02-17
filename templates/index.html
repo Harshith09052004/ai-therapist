@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Therapist</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <div class="chat-box" id="chatBox">
+        {% for message in chat %}
+            <div class="message user">
+                {{ message.user }}
+            </div>
+            <div class="message ai">
+                {{ message.ai | safe }}
+            </div>
+        {% endfor %}
+    </div>
+
+    <form method="POST" class="input-area">
+        <textarea name="user_input" placeholder="Type how you're feeling..." required></textarea>
+        <button type="submit">Send</button>
+    </form>
+
+</div>
+
+<script>
+    const chatBox = document.getElementById("chatBox");
+    chatBox.scrollTop = chatBox.scrollHeight;
+</script>
+
+</body>
+</html>

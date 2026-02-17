@@ -1,0 +1,25 @@
+text,emotion
+I feel angry and irritated,anger
+I feel frustrated and annoyed,anger
+I feel scared and anxious,fear
+I am nervous about my future,fear
+I feel sad and lonely,sadness
+I feel hopeless and empty,major_depression
+I feel low and tired,minor_depression
+I feel stressed and overwhelmed,stress
+I feel anxious all the time,anxiety
+I feel happy and joyful,joy
+I feel motivated and hopeful,hope
+I feel grateful for my life,gratitude
+I feel peaceful and calm,peace
+I feel confident and proud,confidence
+I feel insecure and doubtful,insecurity
+I feel guilty about my mistake,guilt
+I feel ashamed of myself,shame
+I feel jealous of others,jealousy
+I feel betrayed by someone,betrayal
+I feel attracted to someone,romantic_attraction
+I feel love and affection,love
+I miss someone deeply,missing_someone
+I feel emotional desire,emotional_desire
+I feel curious and inspired,inspiration
